@@ -1,0 +1,15 @@
+# Proprietary firmware, icon packs, and NAND images must NEVER be committed
+*.cdd
+*.CDD
+*.cdi
+*.CDI
+*.spi
+*.SPI
+*.bin
+*.BIN
+*.exe
+*.pdf
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
