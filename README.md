@@ -2,6 +2,8 @@
 
 **Bilingual Web Emulator (TR / EN) • Apache License 2.0**
 
+> 🚀 **Live Web Emulator / Canlı Web Emülatörü:** [**Open Simulator in Browser → https://ta2vip.github.io/ta2vip-d878uv2-simulator/**](https://ta2vip.github.io/ta2vip-d878uv2-simulator/)
+
 A standalone, browser-based **ARM Cortex-M4F (Thumb-1 / Thumb-2)** hardware emulator for the AT-D878UV II Plus VHF/UHF DMR handheld transceiver architecture. Runs completely client-side in your browser with zero hardcoded UI — it executes real machine code from any `.CDD` or `.bin` firmware you load locally.
 
 > **Disclaimer / Yasal Uyarı:** This repository contains **only** the open-source emulator and helper scripts licensed under **Apache-2.0**. No proprietary firmware, icon/font packs, codeplugs, or copyrighted vendor assets are included. Files loaded in the browser stay 100% on your local machine.
@@ -21,10 +23,10 @@ A standalone, browser-based **ARM Cortex-M4F (Thumb-1 / Thumb-2)** hardware emul
 
 ## Quick Start / Hızlı Başlangıç
 
-### Option 1: GitHub Pages (Static Web)
-1. Push this folder to a GitHub repository (`main` branch).
-2. Enable **Settings → Pages → Source: GitHub Actions**; [pages.yml](.github/workflows/pages.yml) deploys `index.html` automatically.
-3. Open the GitHub Pages URL, choose **TR** or **EN**, and load your own `.CDD` / `.bin` firmware and optional 256 MB `.spi` NAND dump via the top buttons.
+### Option 1: Live Web Emulator (No Install)
+1. Open the hosted emulator directly: [**https://ta2vip.github.io/ta2vip-d878uv2-simulator/**](https://ta2vip.github.io/ta2vip-d878uv2-simulator/)
+2. Choose **TR** or **EN** from the top bar, then load your own `.CDD` / `.bin` firmware and optional 256 MB `.spi` NAND dump via the top buttons.
+3. To self-host on your own fork, enable **Settings → Pages → Source: GitHub Actions**; [pages.yml](.github/workflows/pages.yml) deploys `index.html` automatically.
 
 ### Option 2: Local Runner (Windows / Node.js)
 1. Run `start-sim.cmd` (or `node serve.cjs`).
